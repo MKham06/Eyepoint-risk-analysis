@@ -8,10 +8,12 @@ I owned EyePoint, a US biotech stock, when it fell 67% on August 17, 2026. This 
 
 | | EyePoint (EYPT) | Biotech fund (XBI) |
 |---|---|---|
-| Growth from start to Aug 14, 2026 | +101% | +72% |
+| Growth from start to Aug 14, 2026 | +103% | +72% |
 | Day before the crash (Aug 14) | +9.4% | +0.35% |
 | Crash day (Aug 17) | -67% | +1% |
-| $100 invested at the start is now worth | $2.73 | $169.86 |
+| $100 invested at the start, as of Dec 22, 2026 | $2.76 | $170.02 |
+
+![Growth of 100 dollars in EyePoint vs. XBI over 2 years](growth.png)
 
 - Typical daily move in the 30 trading days before the crash (standard deviation): **4.4%**
 - Size of the crash: **15.29 standard deviations**
@@ -45,7 +47,7 @@ So I would have sold about half my shares before the results. If the news was go
 5. Divides the size of the crash by that number
 6. Rescales both price histories to start at $100 so they can be compared fairly
 
-I used two years to match roughly when I first invested.
+The data covers the two years ending December 22, 2026.
 
 ## Limitations
 
